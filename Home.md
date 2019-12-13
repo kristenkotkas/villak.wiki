@@ -2,24 +2,24 @@
 ### `Root`
 |Attribute|Type|Mandatory|Comment|
 |---------|----|---------|-------|
-|`teams`|`Team[]`|✔️|Array holding teams|
-|`rounds`|`Round[]`|✔️|Array holding rounds|
+|`teams`|`Team[]`|✔️|Array holding teams.|
+|`rounds`|`Round[]`|✔️|Array holding rounds.|
 
 ### `Team`
 |Attribute|Type|Mandatory|Comment|
 |---------|----|---------|-------|
-|`name`|`string`|✔️|Name of the team. Displayed also to the players|
+|`name`|`string`|✔️|Name of the team. Displayed also to the players.|
 
 ### `Round`
 |Attribute|Type|Mandatory|Comment|
 |---------|----|---------|-------|
-|`categories`|`Category[]`|✔️|All the categories in given round|
+|`categories`|`Category[]`|✔️|All the categories in given round.|
 
 ### `Category`
 |Attribute|Type|Mandatory|Comment|
 |---------|----|---------|-------|
-|`name`|`string`|✔️|Name of the given category|
-|`questions`|`Question[]`|✔️|All the questions in given category|
+|`name`|`string`|✔️|Name of the given category. Displayed also to the players.|
+|`questions`|`Question[]`|✔️|All the questions in given category.|
 
 ### `Question`
 |Attribute|Type|Mandatory|Comment|
